@@ -1,4 +1,5 @@
 {
+    "editor.formatOnSave": true,
     "Lua.diagnostics.disable": [
         "lowercase-global"
     ],
@@ -19,5 +20,15 @@
         "DATA",
         "default",
         "util"
-    ]
+    ],
+    "Lua.format.defaultConfig": {
+        "call_arg_parentheses": "remove_table_only",
+        "max_line_length": "999999",
+        "space_around_table_field_list": "false",
+        "indent_style": "space",
+        "indent_size": "4",
+        "space_around_table_append_operator": "false",
+        "space_inside_square_brackets": "false",
+        "quote_style": "double"
+    }
 }
